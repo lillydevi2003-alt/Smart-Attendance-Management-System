@@ -1,5 +1,0 @@
-node_modules/
-database/attendance.db
-.env
-dist/
-.DS_Store
